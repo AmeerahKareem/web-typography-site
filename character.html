@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Favorite Character</title>
+  <link rel="stylesheet" href="style.css"/>
+  <style>
+    body {
+      background-color: black;
+      color: #e6f75e;
+      font-family: 'koloss', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    .character-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: row;
+      gap: 2rem;
+      padding: 4rem 2rem;
+      flex-wrap: wrap;
+    }
+
+
+ .filmstrip { /*Film Cell itself*/
+      display: grid;
+      grid-template-columns: repeat(1, 200px);
+      gap: 10px;
+      transform: rotate(45deg); 
+}
+
+ .film-cell { /*Film Cell bcg*/
+      background-color: #e6f75e;
+      width: 120px;
+      height: 120px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 5rem;
+      font-weight: bold;
+      color: rgb(0, 0, 0);
+ }
+
+    .corner-text {
+  padding: 1rem 2rem;
+ font-weight: bold;
+  text-align: center;
+  font-size: 20px;
+}
+
+
+ .koloss-footer {
+      text-align: right;
+      padding: 1rem 2rem;
+      font-weight: bold;
+      font-size: 1.5rem;
+      color: #e6f75e;
+}
+
+  
+  </style>
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="index.html">Type as Image</a></li>
+      <li><a href="habitat.html">Natural Habitat</a></li>
+      <li><a href="character.html"class="tab active">Favourite Character</a></li>
+      <li><a href="description.html">Site Description</a></li>
+    </ul>
+  </nav>
+<main class="character-container">
+  
+    <div class="filmstrip">
+      <div class="film-cell">3</div>
+      <div class="film-cell">3</div>
+      <div class="film-cell">3</div>
+      <div class="film-cell">3</div>
+</div>
+    
+    <div class="corner-text">
+      I love the cutout <br>
+      looking shape<br>
+      given to the<br>
+      number 3. <br>
+      I think it's very<br>
+      retro-futuristic.</br>
+    </div>
+  </main>
+
+  <div class="koloss-footer">KOLOSS</div>
+</body>
+</html>
+  

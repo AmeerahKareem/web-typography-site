@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Site Description</title>
+  <link rel="stylesheet" href="style.css"/>
+
+<style>
+body {
+  background-color: #1e1e1e;
+  color: white;
+  font-family: 'koloss', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  background-color: #2a0078;
+  padding: 2rem;
+  position: relative;
+}
+
+.description-box {
+  background-color: #020a2bb3;
+  padding: 1rem;
+  color: #ede8e6;
+  font-weight: bold;
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  max-width: 600px;
+}
+
+.poster-row {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.image-area {
+  position: relative;
+  width: 100%;
+  height: 360px;
+}
+
+.image-area img {
+  position: absolute;   
+  width: 200px;         
+}
+
+.img1 { top: 30%; left: 0%; transform: rotate(-10deg); }
+.img2 { top: 4%; left: 22%; transform: rotate(8deg); }
+.img3 { top: 30%; left: 78%; transform: rotate(-6deg); }
+.img4 { top: 4%; left: 62%; transform: rotate(-12deg); }
+.img5 { top: 35%; left: 42%; transform: rotate(-6deg); }
+
+.citation-box {
+  background-color: #2a0078;
+  color: white;
+  padding: 1rem;
+  font-weight: bold;
+  max-width: 300px;
+  margin-bottom: 1.5rem;
+}
+
+.citation-yellow {
+  background-color: yellow;
+  color: blue;
+}
+
+.credit-row {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.footer-label {
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.5rem;
+  margin-top: 2rem;
+  color: white;
+}
+
+.container {
+  display: flex;           
+  gap: 20px;             
+}
+
+.box {
+  color: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <ul>
+    <li><a href="index.html">Type as Image</a></li>
+    <li><a href="habitat.html">Natural Habitat</a></li>
+    <li><a href="character.html">Favourite Character</a></li>
+    <li><a href="description.html" class="tab active">Site Description</a></li>
+  </ul>
+</nav>
+
+<main>
+
+  <h1>Typography & Site Description</h1>
+
+  <div class="description-box">
+    <p><strong>Description:</strong> My concept is based on “Black Mirror’s” fictive comic book covers. The show has a Sci-Fi, futuristic theme which draws watchers in, and makes you fear the direction that technology is going in.</p>
+  </div>
+
+  <div class="poster-row">
+    <div class="image-area">
+      <img src="Images/National Anthem.png" alt="Poster 1" class="img1">
+      <img src="Images/Nosedive.png" alt="Poster 2" class="img2">
+      <img src="Images/San Juniperno.png" alt="Poster 3" class="img3">
+      <img src="Images/White Christmas.png" alt="Poster 4" class="img4">
+      <img src="Images/Playtest.png" alt="Poster 5" class="img5">
+    </div>
+  </div>
+
+  <div class="container">
+
+    <div class="box">
+      <div class="citation-box citation-yellow">
+        <p><strong>Name:</strong> Ameerah Kareem</p>
+        <p><strong>Typeface:</strong> “Koloss”, created by Jakob Erbar in 1923. 
+        <a href="https://fontsinuse.com/typefaces/568/koloss">Koloss on Fonts In Use.</a></p>
+        <p>I downloaded it from <a href="https://www.1001fonts.com/koloss-font.html">1001 Fonts</a></p>
+      </div>
+    </div>
+
+    <div class="box">
+      <div class="credit-row">
+        <div class="citation-box">
+          <p><strong>Info:</strong> The posters were created by 
+          <a href="https://www.behance.net/butcherbilly">ButcherBilly</a></p>
+          <p>My images were created with prompts on ChatGPT.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</main>
+
+</body>
+</html>
